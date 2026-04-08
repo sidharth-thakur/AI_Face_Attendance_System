@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(pip uninstall:*)",
+      "Bash(pip install:*)",
+      "Bash(conda run:*)",
+      "Bash(\"C:/Users/sidha/anaconda3/envs/face-attendance/python.exe\" -c \"import database; database.ensure_file\\(\\); s=database.get_store\\(\\); print\\('Students:', len\\(s.students\\)\\)\")",
+      "Bash(C:/Users/sidha/anaconda3/envs/face-attendance/python.exe -c ':*)",
+      "Bash(\"C:/Users/sidha/anaconda3/envs/face-attendance/python.exe\" -m uvicorn main:app --host 127.0.0.1 --port 8000 --reload)",
+      "Bash(curl -s http://127.0.0.1:8000/api/students)",
+      "Bash(powershell:*)",
+      "Bash(\"C:/Users/sidha/anaconda3/envs/face-attendance/python.exe\" -m uvicorn main:app --host 127.0.0.1 --port 8000)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill //PID 18716 //F)",
+      "Bash(taskkill //PID 16508 //F)",
+      "Bash(taskkill //PID 7492 //F)",
+      "Bash(taskkill //PID 2228 //F)",
+      "Bash(\"C:/Users/sidha/anaconda3/envs/face-attendance/python.exe\" -m uvicorn main:app --host 127.0.0.1 --port 8001)",
+      "Bash(venv/Scripts/python.exe -c \"import fastapi; import openpyxl; import cv2; import face_recognition; import numpy; import pydantic; print\\('All imports OK'\\)\")",
+      "Bash(venv/Scripts/python.exe -m pip install -q -r requirements.txt)",
+      "Bash(venv/Scripts/python.exe --version)",
+      "Bash(venv/Scripts/python.exe -m pip install -q fastapi uvicorn[standard] openpyxl python-dotenv opencv-python numpy python-multipart apscheduler reportlab pillow)",
+      "Bash(venv/Scripts/python.exe -m pip install face-recognition)"
+    ]
+  }
+}
